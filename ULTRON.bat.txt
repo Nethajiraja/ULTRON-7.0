@@ -1,0 +1,5 @@
+@echo off
+cd /d C:\ULTRON
+call venv313\Scripts\activate.bat
+python -m interface.desktop
+pause

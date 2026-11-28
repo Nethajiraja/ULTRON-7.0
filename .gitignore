@@ -1,0 +1,57 @@
+# Environment variables & secrets (keep private)
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+venv/
+venv313/
+.venv/
+env/
+ENV/
+
+# Python cache & compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local databases, personal chat history & local settings
+database/
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Logs, error dumps & temporary files
+logs/
+*.log
+ultron_error.txt
+*.tmp
+*.temp
+*.bak
+*.swp
+
+# PyInstaller build & distribution outputs
+build/
+dist/
+*.manifest
+
+# Packaging / distribution metadata
+*.egg-info/
+.eggs/
+eggs/
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
